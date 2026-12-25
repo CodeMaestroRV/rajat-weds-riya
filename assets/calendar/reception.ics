@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rajat & Riya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reception-2027-02-03@rajat-weds-riya
+DTSTAMP:20261225T111114Z
+DTSTART:20270203T143000Z
+DTEND:20270203T163000Z
+SUMMARY:Reception · Rajat & Riya's Wedding
+LOCATION:Braham Laxmi\, Railway Road\, Dayala Chack (Hiranagar)\, Kathua
+DESCRIPTION:An evening of celebration with family & friends\nhttps://codema
+ estrorv.github.io/rajat-weds-riya/
+END:VEVENT
+END:VCALENDAR

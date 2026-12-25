@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rajat & Riya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:shagun-2027-01-29@rajat-weds-riya
+DTSTAMP:20261225T111114Z
+DTSTART:20270129T053000Z
+DTEND:20270129T073000Z
+SUMMARY:Shagun · Rajat & Riya's Wedding
+LOCATION:Groom's Residence\, Ward No. 2\, Hiranagar (Gurha-Priyan)
+DESCRIPTION:An auspicious beginning\, blessed by family\nhttps://codemaestr
+ orv.github.io/rajat-weds-riya/family/
+END:VEVENT
+END:VCALENDAR

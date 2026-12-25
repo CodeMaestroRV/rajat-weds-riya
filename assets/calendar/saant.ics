@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rajat & Riya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saant-2027-01-30@rajat-weds-riya
+DTSTAMP:20261225T111114Z
+DTSTART:20270130T043000Z
+DTEND:20270130T063000Z
+SUMMARY:Saant · Rajat & Riya's Wedding
+LOCATION:Groom's Residence\, Ward No. 2\, Hiranagar (Gurha-Priyan)
+DESCRIPTION:Haldi & vatna — a golden glow for the groom\nhttps://codemaes
+ trorv.github.io/rajat-weds-riya/family/
+END:VEVENT
+END:VCALENDAR

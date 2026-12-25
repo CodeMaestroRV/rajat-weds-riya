@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rajat & Riya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:satsang-2027-01-23@rajat-weds-riya
+DTSTAMP:20261225T111114Z
+DTSTART:20270123T063000Z
+DTEND:20270123T083000Z
+SUMMARY:Satsang · Rajat & Riya's Wedding
+LOCATION:Groom's Residence\, Ward No. 2\, Hiranagar (Gurha-Priyan)
+DESCRIPTION:Seeking divine blessings with devotion & prayer\nhttps://codema
+ estrorv.github.io/rajat-weds-riya/family/
+END:VEVENT
+END:VCALENDAR

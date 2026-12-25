@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rajat & Riya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-2027-01-31@rajat-weds-riya
+DTSTAMP:20261225T111114Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Wedding Ceremony · Rajat & Riya's Wedding
+LOCATION:Dewan Resort\, Kathua
+DESCRIPTION:Seven sacred vows around the holy fire\nFollowing the Barat arr
+ ival\nhttps://codemaestrorv.github.io/rajat-weds-riya/family/
+END:VEVENT
+END:VCALENDAR

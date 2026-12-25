@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rajat & Riya//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:barat-2027-01-31@rajat-weds-riya
+DTSTAMP:20261225T111114Z
+DTSTART:20270131T133000Z
+DTEND:20270131T153000Z
+SUMMARY:Departure of Barat · Rajat & Riya's Wedding
+LOCATION:From Groom's Residence\, Ward No. 2\, Hiranagar (Gurha-Priyan) to 
+ Dewan Resort\, Kathua
+DESCRIPTION:The groom sets out with music\, dhol & dance\nhttps://codemaest
+ rorv.github.io/rajat-weds-riya/family/
+END:VEVENT
+END:VCALENDAR
